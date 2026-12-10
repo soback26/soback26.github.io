@@ -209,7 +209,9 @@ header {
 .note-intro { border-top: 1px solid var(--ink); padding-top: 22px; }
 .note-intro p { font-size: 1rem; line-height: 1.7; color: var(--ink-2); max-width: 62ch; }
 .note-intro p + p { margin-top: 28px; }
-.stack-head .note-intro { border-top: 0; padding-top: 0; margin-top: 32px; }
+.stack-head .note-intro { border: 0; padding-top: 0; margin-top: 20px; }
+.stack-head .note-intro p { line-height: 1.6; max-width: 40ch; }
+.stack-head .note-intro p + p { margin-top: 22px; }
 .note-zh-label { margin-top: 64px; letter-spacing: 0.2em; }
 .note-zh, .note-zh-label { font-family: 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif; }
 .note-zh p { line-height: 1.9; text-align: justify; }
@@ -228,6 +230,9 @@ a.post-row:hover .tool-cta span { transform: translateX(4px); }
 .post-date { margin-top: 20px; }
 .post-back { margin-top: 44px; max-width: 420px; }
 
+@media (max-width: 1024px) {
+  .stack-head .note-intro p { max-width: 60ch; }
+}
 @media (max-width: 640px) {
   .post-row { grid-template-columns: 1fr; gap: 12px; }
 }
