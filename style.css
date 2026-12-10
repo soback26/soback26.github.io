@@ -210,6 +210,10 @@ header {
 .note-intro p { font-size: 1rem; line-height: 1.7; color: var(--ink-2); max-width: 62ch; }
 .note-intro p + p { margin-top: 28px; }
 .stack-head .note-intro { border-top: 0; padding-top: 0; margin-top: 32px; }
+.note-zh-label { margin-top: 64px; letter-spacing: 0.2em; }
+.note-zh, .note-zh-label { font-family: 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif; }
+.note-zh p { line-height: 1.9; text-align: justify; }
+.note-zh strong { font-weight: 600; color: var(--ink); }
 .stack-body > .eyebrow:first-child + .tool-rows { margin-top: 0; }
 .post-row {
   display: grid; grid-template-columns: 200px 1fr; gap: 32px;
