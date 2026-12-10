@@ -212,8 +212,8 @@ header {
 .stack-head .note-intro { border: 0; padding-top: 0; margin-top: 20px; }
 .stack-head .note-intro p { line-height: 1.6; max-width: 40ch; }
 .stack-head .note-intro p + p { margin-top: 22px; }
-.note-zh-label { margin-top: 64px; letter-spacing: 0.2em; }
-.note-zh, .note-zh-label { font-family: 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif; }
+.note-intro.note-zh { margin-top: 56px; padding-top: 56px; border-top-color: var(--rule); }
+.note-zh { font-family: 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif; }
 .note-zh p { line-height: 1.9; text-align: justify; }
 .note-zh strong { font-weight: 600; color: var(--ink); }
 .stack-body > .eyebrow:first-child + .tool-rows { margin-top: 0; }
