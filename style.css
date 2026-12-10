@@ -207,8 +207,10 @@ header {
 
 /* ── Notes ── */
 .note-intro { border-top: 1px solid var(--ink); padding-top: 22px; }
-.note-intro p { font-size: 1rem; line-height: 1.65; color: var(--ink-2); max-width: 62ch; }
-.note-intro p + p { margin-top: 18px; }
+.note-intro p { font-size: 1rem; line-height: 1.7; color: var(--ink-2); max-width: 62ch; }
+.note-intro p + p { margin-top: 28px; }
+.stack-head .note-intro { border-top: 0; padding-top: 0; margin-top: 32px; }
+.stack-body > .eyebrow:first-child + .tool-rows { margin-top: 0; }
 .post-row {
   display: grid; grid-template-columns: 200px 1fr; gap: 32px;
   padding: 24px 0; border-bottom: 1px solid var(--rule);
